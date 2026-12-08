@@ -6,7 +6,7 @@ on:
 
 jobs:
   release:
-    uses: cap-java/.github/.github/workflows/release.yml@9fc20a42d6556aa4cab5fcfe0f58002aa4851103 #main
+    uses: cap-java/.github/.github/workflows/release.yml@cdb02625a37717e353b73580c15cb6985add1d87 #main
     with:
       blackduck-project-name: com.sap.cds.feature.n8n
       blackduck-included-modules: cds-feature-n8n
